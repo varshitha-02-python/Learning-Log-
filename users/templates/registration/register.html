@@ -1,0 +1,18 @@
+{% extends "Mainapp/base.html" %}
+
+{%block content%}
+
+{% if form.errors %}
+
+<p>Your username and password did not match. Please try again</p>
+
+{% endif %}
+
+<form action="{% url 'users:regisyer' %}" method="POST">
+    {% csrf_token %}
+    {{form.as_p}}
+
+    <button name="" submit">Register</button>
+    <input </form>
+
+    {%endblock content %}
